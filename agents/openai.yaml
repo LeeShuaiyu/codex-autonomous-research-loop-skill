@@ -1,0 +1,4 @@
+interface:
+  display_name: "自主科研闭环"
+  short_description: "以强制文献检索、分级验证和独立审查持续推进自主科研目标"
+  default_prompt: "Use $autonomous-research-loop 按文献驱动的闭环方式自主推进这个科研目标。"
